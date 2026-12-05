@@ -1,8 +1,8 @@
-# SketchUp Professional — Windows 3D & CAD Guide (10 & 11)
+# SketchUp Pro— Windows Setup 3D & CAD Guide (10 & 11)
 
 Windows 10 & 11 · modeling · 3d & cad.
 
-**SketchUp Professional** on **Windows 10 and 11** — modeling and day-to-day notes for engineers.
+**SketchUp Pro** on **Windows 10 and 11** — modeling and day-to-day notes for engineers.
 
 ## Get started
 
